@@ -203,3 +203,15 @@ All tests passed successfully.
 - Year: 2026
 
 This project was developed for academic purposes.
+
+## 13. Sample Data
+
+The sample_data folder contains fictional restaurant
+transaction records and an example customer invoice.
+
+- sample_transactions.csv: Example completed orders
+  and payment records.
+- sample_invoice.txt: Example customer invoice.
+
+These files demonstrate the application's CSV file
+handling and invoice generation functionality. 
