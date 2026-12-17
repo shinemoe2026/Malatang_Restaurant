@@ -1,0 +1,5 @@
+order_id,customer_id,pager_number,menu,spice,weight,amount,payment_method,date
+ORD001,C001,1,Spicy Beef Bone Soup,Light spicy,600,18.00,Cash,2026-12-15T01:07:37.035779
+ORD002,C002,1,Spicy Beef Bone Soup,Light spicy,600,18.00,Cash,2026-12-15T11:30:33.113955
+ORD003,C003,3,Spicy Beef Bone Soup,Medium spicy,500,15.00,Card,2026-12-15T12:40:13.501011+01:00
+ORD004,C004,1,Tomato Soup,Not applicable,450,13.50,Cash,2026-12-17T21:12:02.737109+01:00

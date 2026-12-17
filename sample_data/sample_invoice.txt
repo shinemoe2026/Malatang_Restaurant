@@ -1,0 +1,24 @@
+
+========================================
+          MALATANG RESTAURANT
+             Berlin, Germany
+========================================
+             CUSTOMER INVOICE
+----------------------------------------
+Invoice No: ORD002
+Date: 15.12.2026 11:30:38
+Customer ID: C002
+Pager No: 1
+----------------------------------------
+Menu: Spicy Beef Bone Soup
+Spice: Light spicy
+Food weight: 600 g
+Price per 100g: EUR 3.00
+----------------------------------------
+Total amount: EUR 18.00
+Payment method: Cash
+Received: EUR 50.00
+Change: EUR 32.00
+----------------------------------------
+       Thank you for your visit!
+========================================
