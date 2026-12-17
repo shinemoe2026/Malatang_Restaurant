@@ -1,149 +1,145 @@
-# Malatang_Restaurant
 # Malatang Restaurant Ordering and Payment System
 
-## 1. Project Overview
+## Project Overview
 
-This project is a Python-based command-line interface (CLI)
+This project is a Python-based Command-Line Interface (CLI)
 application designed for a self-service Malatang restaurant
 in Berlin, Germany.
 
-The system manages customer orders, weight-based pricing,
-payments, customer pagers, transaction history and
-restaurant income reports.
+The system manages customer orders, food selection,
+weight-based pricing, payments, customer pagers,
+invoice generation and sales reports.
 
-The project applies fundamental Python programming concepts
-and Object-Oriented Programming (OOP).
+The application uses Object-Oriented Programming (OOP)
+and file handling without requiring a graphical user
+interface or an external database.
 
-## 2. Project Objectives
+## Key Features
 
-- Simplify the restaurant ordering process.
-- Calculate food prices automatically.
-- Manage customer identification using pager numbers.
-- Process cash and simulated card payments.
-- Store completed transactions using CSV files.
-- Generate daily, weekly and monthly income reports.
-- Reduce input errors through validation and navigation.
+- Seven food menu options
+- Four spice levels for selected dishes
+- Automatic price calculation (€3 per 100 grams)
+- Automatic order and customer ID generation
+- Cash and simulated card payments
+- Automatic cash change calculation
+- Management of 30 customer pagers
+- Pager ringing and food collection confirmation
+- Customer invoice generation in TXT format
+- Transaction storage in CSV format
+- Transaction history
+- Daily, weekly and monthly income reports
+- Berlin local time zone (Europe/Berlin)
+- Back and cancellation functionality
+- Uppercase and lowercase command input
+- Input validation and exception handling
+- Automated testing
 
-## 3. System Features
+## Food Menu
 
-### Food Menu
-
-1. Spicy Beef Bone Soup
-2. Tom Yum Soup
-3. Mala Salad
-4. Regular Beef Bone Soup
-5. Tomato Soup
-6. Mushroom Soup
-7. Chicken Soup
+| No. | Menu | Spice Selection |
+|-----|------|-----------------|
+| 1 | Spicy Beef Bone Soup | Yes |
+| 2 | Tom Yum Soup | Yes |
+| 3 | Mala Salad | Yes |
+| 4 | Regular Beef Bone Soup | No |
+| 5 | Tomato Soup | No |
+| 6 | Mushroom Soup | No |
+| 7 | Chicken Soup | No |
 
 ### Spice Levels
 
-The first three menu items support four spice levels:
+1. Light spicy
+2. Medium spicy
+3. High spicy
+4. Extra extra spicy
 
-- Light spicy
-- Medium spicy
-- High spicy
-- Extra extra spicy
-
-### Food Pricing
-
-The restaurant charges EUR 3.00 per 100 grams.
-
-For example, 500 grams of food costs EUR 15.00.
-
-### Payment Management
-
-- Cash payments
-- Simulated card payments
-- Payment validation
-- Automatic change calculation
-- Payment receipt display
-
-### Pager Management
-
-- 30 customer pagers
-- Customer identification using pager numbers
-- Pager assignment after successful payment
-- Simulated pager activation
-- Food collection confirmation
-- Automatic pager availability after food collection
-
-### Order Navigation
-
-- B or b: Go back to the previous step.
-- C or c: Cancel the current order.
-- Y or y: Confirm an action when requested.
-- N or n: Reject a payment approval or indicate that
-  food has not been collected.
-- 0: Exit the main application.
-
-### Income Reports
-
-- Daily income
-- Weekly income
-- Monthly income
-- Cash income
-- Card income
-- Total sales revenue
-- Number of completed orders
-
-## 4. Project Structure
-
-| File | Description |
-|------|-------------|
-| config.py | Restaurant constants, menu and pricing |
-| models.py | Order, Customer, Payment and Pager classes |
-| main.py | Main CLI application and management functions |
-| test_system.py | Automated system testing |
-| pager_transactions.csv | Automatically generated transaction records |
-| README.md | Project documentation |
-
-## 5. Technologies and Programming Concepts
+## Technologies and Python Concepts
 
 - Python 3
 - Command-Line Interface (CLI)
-- Object-Oriented Programming (OOP)
-- Constructors
-- Getter and setter methods
-- Lists and dictionaries
-- Conditional statements
-- For and while loops
-- Functions and modules
+- Classes and objects
+- Attributes and methods
+- Encapsulation, getters and setters
+- Functions
+- Loops and conditional statements
 - Exception handling
-- CSV file handling
-- Decimal calculations
-- Date and time operations
+- File handling and data persistence
+- Modules and packages
+- Decimal-based financial calculations
+- Comments and docstrings
 
-## 6. System Requirements
-
-- Python 3
-- Windows Command Prompt or another terminal
-
-The application uses standard Python libraries:
+### Python Libraries
 
 - csv
 - datetime
 - decimal
+- zoneinfo
 
-No external Python packages are required.
+## Project Structure
 
-## 7. How to Run the Application
+```text
+Malatang_Restaurant/
+├── config.py
+├── models.py
+├── main.py
+├── test_system.py
+├── README.md
+└── sample_data/
+    ├── sample_transactions.csv
+    └── sample_invoice.txt
+```
 
-Download or clone this repository.
+### File Descriptions
 
-Open a terminal in the project directory and execute:
+| File | Description |
+|------|-------------|
+| config.py | Menu, spice levels, constants and price calculation |
+| models.py | Order, Customer, Payment and Pager classes |
+| main.py | Main application, ordering, payments and reports |
+| test_system.py | Automated tests for core system functions |
+| README.md | Project documentation and execution instructions |
+| sample_transactions.csv | Example transaction records |
+| sample_invoice.txt | Example customer invoice |
+
+## Installation and Execution
+
+### Requirements
+
+- Python 3.9 or later
+- Command Prompt, Terminal or GitHub Codespaces
+
+The application mainly uses Python standard libraries.
+
+If time zone data is unavailable, install it using:
+
+```bash
+python -m pip install tzdata
+```
+
+### Running the Application
+
+Download or clone the GitHub repository.
+
+Open a terminal inside the project directory and run:
 
 ```bash
 python main.py
 ```
 
-The main restaurant menu will appear in the terminal.
+On systems where Python is accessed using python3, run:
 
-The application can also be executed using GitHub Codespaces.
+```bash
+python3 main.py
+```
 
-## 8. Main Menu
+## Main Menu
 
 ```text
+=============================================
+    MALATANG RESTAURANT ORDERING SYSTEM
+              Berlin, Germany
+=============================================
+
 1. Create New Order
 2. View Food Menu
 3. View Ringing Cards
@@ -155,63 +151,142 @@ The application can also be executed using GitHub Codespaces.
 0. Exit
 ```
 
-## 9. How to Run the Tests
+## Example Usage
 
-Execute the following command:
+1. Select option 1 to create a new order.
+2. Enter the food weight in grams.
+3. Select a food menu item.
+4. Select a spice level if applicable.
+5. Enter an available pager number.
+6. Review and confirm the order.
+7. Select cash or card payment.
+8. Complete the payment.
+9. Choose whether to generate a customer invoice.
+10. Ring the customer's pager when the food is ready.
+11. Confirm food collection.
+
+### Example Price Calculation
+
+```text
+Food weight: 600 grams
+Price per 100 grams: EUR 3.00
+Total amount: EUR 18.00
+
+Cash received: EUR 20.00
+Change: EUR 2.00
+```
+
+### Navigation Commands
+
+| Command | Function |
+|---------|----------|
+| B or b | Go back where available |
+| C or c | Cancel the current order |
+| Y or y | Confirm |
+| N or n | Decline where available |
+| 0 | Exit from the main menu |
+
+## File Handling and Data Storage
+
+Completed transactions are automatically saved in:
+
+```text
+pager_transactions.csv
+```
+
+The file contains order IDs, customer IDs, pager numbers,
+food selections, spice levels, food weights, payment
+amounts, payment methods and transaction dates.
+
+The system retrieves these records to display transaction
+history and calculate daily, weekly and monthly income.
+
+Customer invoices are displayed in the terminal and saved
+as text files when requested.
+
+Example:
+
+```text
+Invoice_ORD001.txt
+```
+
+Transaction dates and invoice timestamps use the
+Europe/Berlin time zone.
+
+Generated transaction and invoice files are stored in the
+current working directory when running the application.
+
+## Sample Data
+
+The sample_data folder contains example files for
+demonstration and testing purposes:
+
+- sample_transactions.csv
+- sample_invoice.txt
+
+These are separate examples of the files generated
+by the application.
+
+The application does not automatically load or update
+the files inside the sample_data folder.
+
+## Testing
+
+Automated tests are included in test_system.py.
+
+The tests cover:
+
+- Food price calculation
+- Customer pager identification
+- Payment and change calculation
+- Pager assignment
+- Pager ringing
+- Food collection confirmation
+
+To execute the tests:
 
 ```bash
 python test_system.py
 ```
 
-The automated tests verify:
-
-- Order price calculations
-- Customer identification
-- Payment and change calculations
-- Pager assignment
-- Pager activation
-- Food collection
-
-Expected final output:
+Expected output:
 
 ```text
 All tests passed successfully.
 ```
 
-## 10. System Limitations
+Manual testing can also be performed using valid and
+invalid inputs to evaluate the system's functionality
+and exception handling.
 
-- Card payments are simulated.
-- Physical pager activation is simulated.
-- Active pager assignments reset when the program restarts.
-- The system calculates sales revenue rather than net profit.
-- The application does not include a graphical user interface.
+## Limitations
 
-## 11. Future Improvements
+- The application operates through a terminal only.
+- Card payments and pager ringing are simulated.
+- Transaction records are stored in CSV files.
+- Pager statuses are maintained during the running session.
+- No external database or physical printer is connected.
 
-- Integration with physical pager devices
-- Integration with actual payment terminals
+## Future Improvements
+
 - Database integration
-- Permanent storage of active pager assignments
-- Improved transaction reporting
+- Restaurant table and seating management
+- Customer loyalty programme
+- Food inventory management
+- Employee and shift management
+- Integration with physical pager and payment devices
+- Physical receipt printer integration
 
-## 12. Author
+## Academic Information
 
-- Name: Shine Moe Aung
-- University: GISMA University of Applied Sciences
-- Programme: BSc Computer Science
-- Module: B100 - Introduction to Computer Programming
-- Year: 2026
+University: GISMA University of Applied Sciences
 
-This project was developed for academic purposes.
+Programme: BSc Computer Science
 
-## 13. Sample Data
+Module: B100 - Introduction to Computer Programming
+with Python
 
-The sample_data folder contains fictional restaurant
-transaction records and an example customer invoice.
+Project: Design and Implementation of Ordering
+and Payment System
 
-- sample_transactions.csv: Example completed orders
-  and payment records.
-- sample_invoice.txt: Example customer invoice.
-
-These files demonstrate the application's CSV file
-handling and invoice generation functionality. 
+Author: Shine Moe Aung
