@@ -1,4 +1,5 @@
-# Malatang Restaurant Ordering and Payment System
+# Design and Implementation of Ordering and Payment System
+
 
 ## Project Overview
 
