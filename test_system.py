@@ -1,4 +1,3 @@
-#20
 """Automated testing for the restaurant system."""
 
 from decimal import Decimal
