@@ -1,5 +1,4 @@
- #7,9,10,12
-"""Object-oriented classes for the restaurant system."""
+ """Object-oriented classes for the restaurant system."""
 
 from decimal import Decimal
 
@@ -11,7 +10,7 @@ from config import (
     calculate_price
 )
 
-#7 
+
 class Order:
     """Represent a customer's food order."""
 
@@ -89,7 +88,7 @@ class Order:
         print("Weight:", self._weight, "g")
         print(f"Total: EUR {self.calculate_total():.2f}")
 
-#9
+
 class Customer:
     """Represent a customer identified by a pager number."""
 
@@ -129,7 +128,7 @@ class Customer:
         print("Customer ID:", self._customer_id)
         print("Pager number:", self._pager_number)
 
-#10
+
 class Payment:
     """Represent a customer payment."""
 
@@ -194,7 +193,7 @@ class Payment:
         print(f"Received: EUR {self._received:.2f}")
         print(f"Change: EUR {self.calculate_change():.2f}")
 
-#12
+
 class Pager:
     """Represent a restaurant customer pager."""
 
