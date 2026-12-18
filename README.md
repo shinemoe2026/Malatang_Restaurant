@@ -102,6 +102,23 @@ Malatang_Restaurant/
 | sample_transactions.csv | Example transaction records |
 | sample_invoice.txt | Example customer invoice |
 
+### Why Modular Programming Is Used
+
+The application is divided into three main Python modules
+(config.py, models.py and main.py) to separate configuration,
+object-oriented classes and application operations.
+
+This modular structure provides several advantages:
+
+- Readability: Smaller files are easier to understand.
+- Maintainability: Individual modules can be updated independently.
+- Reusability: Functions and classes can be imported and reused.
+- Testing: Individual components can be tested independently.
+- Organization: Each module has a clear responsibility.
+
+The test_system.py file is kept separate to perform automated
+testing without starting the interactive application.
+
 ## Installation and Execution
 
 ### Requirements
