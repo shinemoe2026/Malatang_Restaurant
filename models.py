@@ -1,4 +1,4 @@
- """Object-oriented classes for the restaurant system."""
+"""Object-oriented classes for the restaurant system."""
 
 from decimal import Decimal
 
