@@ -1,4 +1,3 @@
-# 4, 6, 8, 11, 13, 14, 15, 16, 17, 18
 """Main command-line restaurant application."""
 
 import csv
@@ -15,7 +14,6 @@ from config import (
 from models import Order, Customer, Payment, Pager
 
 
-#4
 def display_food_menu():
     """Display the available restaurant menu."""
 
@@ -28,7 +26,7 @@ def display_food_menu():
 
     print("=" * 45)
 
-#6
+
 def select_menu():
     """Allow the user to select a food item."""
 
@@ -55,7 +53,6 @@ def select_menu():
         except ValueError:
             print("Enter a valid number, B or C.")
 
-#8
 
 def enter_food_weight():
     """Request and validate the customer's food weight."""
@@ -80,7 +77,7 @@ def enter_food_weight():
         except ValueError as error:
             print("Error:", error)
 
-#11
+
 def process_payment(order):
     """Process cash or simulated card payments."""
 
@@ -149,7 +146,7 @@ def process_payment(order):
 
     return payment
 
-#13
+
 # Create all available restaurant pagers.
 
 pagers = []
@@ -247,7 +244,7 @@ def ring_customer_pager():
     except ValueError as error:
         print("Error:", error)
 
-#14
+
 TRANSACTION_FILE = "pager_transactions.csv"
 
 FIELD_NAMES = [
@@ -293,7 +290,7 @@ def save_transaction(record):
 
         writer.writerow(record)
 
-#15
+
 def display_transactions():
     """Display recorded customer transactions."""
 
@@ -419,7 +416,7 @@ def select_spice(selected_menu):
         except ValueError:
             print("Enter a valid number, B or C.")
 
-#17
+
 def create_new_order():
     """Create an order with back and cancel functionality."""
 
@@ -600,7 +597,7 @@ def create_new_order():
 
     print("=" * 45)
 
-#18
+
 def main():
     """Run the restaurant ordering and payment system."""
 
