@@ -3,12 +3,12 @@
 from decimal import Decimal
 
 
-#2 Define restaurant business constants.
+# Define restaurant business constants.
 
 PRICE_PER_100G = Decimal("3.00")
 MAX_PAGERS = 30
 
-#3 Define the available soup and salad options.
+#Define the available soup and salad options.
 
 menu_names = [
     "Spicy Beef Bone Soup",
@@ -29,7 +29,7 @@ spice_levels = [
     "Extra extra spicy"
 ]
 
-#5
+
 def calculate_price(weight, rate):
     """Calculate the total food price based on weight."""
 
